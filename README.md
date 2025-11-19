@@ -2,11 +2,6 @@
 
 AI-powered real estate chatbot analyzing Pune property trends using Groq LLM.
 
-## 🚀 Live Demo
-
-- **Frontend**: https://your-app.vercel.app
-- **Backend API**: https://real-estate-backend.onrender.com
-
 ## 🛠️ Tech Stack
 
 **Frontend:**
